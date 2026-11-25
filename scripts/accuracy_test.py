@@ -1,11 +1,11 @@
 """Accuracy test: send every golden-set ticket through POST /tickets and score the answers.
 
     python scripts/accuracy_test.py --service http://<service-host>:8000
-    python scripts/accuracy_test.py --report results/accuracy/<run>.csv     # re-score an existing run
+    python scripts/accuracy_test.py --report a1/results/accuracy/<run>.csv     # re-score an existing run
 
 Uses whichever model the service is currently running (switch it via MODEL in .env).
 Tickets are sent one at a time; this measures accuracy, not performance.
-Writes results/accuracy/<timestamp>_<model>.csv (one line per ticket, written as it goes)
+Writes a1/results/accuracy/<timestamp>_<model>.csv (one line per ticket, written as it goes)
 and a matching .md report with overall and per-category accuracy and a confusion matrix.
 A run that stops part-way can be continued with --resume <that csv>.
 """
@@ -22,7 +22,7 @@ from pathlib import Path
 
 from common import CATEGORIES, REPO, load_narratives, md_table, read_csv
 
-OUT_DIR = REPO / "results" / "accuracy"
+OUT_DIR = REPO / "a1" / "results" / "accuracy"
 FIELDS = ["row", "golden", "predicted", "correct", "status", "latency_ms", "model", "model_digest", "request_id", "error"]
 SHORT = {"Credit reporting": "CR", "Debt collection": "DC", "Mortgage": "Mo", "Credit card": "CC",
          "Bank account or service": "BA", "Consumer loan": "CL", "Money transfer or service": "MT"}
@@ -79,7 +79,7 @@ def report(csv_path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--service", default="http://localhost:8000")
-    ap.add_argument("--golden", default=str(REPO / "golden" / "golden_set.csv"))
+    ap.add_argument("--golden", default=str(REPO / "a1" / "golden" / "golden_set.csv"))
     ap.add_argument("--source", default=str(REPO / "ict3113_ticket_P1-3.xlsx"), help="where the narratives come from")
     ap.add_argument("--resume", help="continue an interrupted run's CSV")
     ap.add_argument("--report", help="only re-score an existing results CSV")

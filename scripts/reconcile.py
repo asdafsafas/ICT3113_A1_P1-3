@@ -1,6 +1,6 @@
 """Check a JMeter result file against the service's request log.
 
-    python scripts/reconcile.py results/load/<model>/<rate>rpm_run1.jtl
+    python scripts/reconcile.py a1/results/load/<model>/<rate>rpm_run1.jtl
 
 The brief requires every reported number to reconcile with the kept logs. This matches
 each JMeter sample to its log line by request ID (JMeter sends X-Request-ID) and reports:

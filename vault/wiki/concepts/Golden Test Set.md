@@ -27,12 +27,12 @@ aliases:
 A hand-labelled set of tickets used as ground truth for accuracy, because the raw CFPB labels are noisy. **It must be built and committed before any model sees it**; otherwise the labels drift towards model outputs.
 
 ## Ours
-- **195 tickets** (rows 3000–3199) in `golden/golden_set.csv`, plus **5 excluded**.
+- **195 tickets** (rows 3000–3199) in `a1/golden/golden_set.csv`, plus **5 excluded**.
 - Labelled in the local labeller app (`labeler/labeler.py`, http://localhost:8765). Two groups worked independently:
   - Group A: 2 labellers.
   - Group B: 3 labellers, which allows Fleiss' κ and 2-to-1 majorities.
 - Rules: no conferring until the whole group is done, **no asking an AI**, only the in-app definitions, never look at `source_label`.
-- 49 disagreements were resolved and recorded in `golden/pairs/`. The protocol was revised twice ([[Labelling Protocol]]).
+- 49 disagreements were resolved and recorded in `a1/golden/pairs/`. The protocol was revised twice ([[Labelling Protocol]]).
 - Frozen in tag `prediction-freeze` ([[Prediction Freeze]]).
 
 Category counts and agreement figures: [[Golden Set Summary]].
@@ -42,7 +42,7 @@ Category counts and agreement figures: [[Golden Set Summary]].
 - All reported A2 accuracy uses the test half only. Limits = top-model test accuracy −10 points overall and −15 points per category.
 - Caveat stated in the brief: every model has already seen the full set in A1, so the test half is not new data.
 
-Split computed from `golden/golden_set.csv` at ingest:
+Split computed from `a1/golden/golden_set.csv` at ingest:
 
 | Category | Tuning (odd) | Test (even) |
 |---|---|---|

@@ -13,7 +13,7 @@ related:
   - "[[Evidence Reconciliation]]"
   - "[[Adaptive Stress Test]]"
 sources:
-  - "docs/assignment-1-chat-summary.md"
+  - "a1/docs/assignment-1-chat-summary.md"
 source_type: transcript
 author: "Ridwan (summary of a chat with Codex)"
 date_published: 2026-10-09
@@ -22,13 +22,13 @@ confidence: medium
 key_claims:
   - "Three active members split the work: Ridwan JMeter, Tze Han models + SUT Mac, Zong Han requirements/workload/predictions"
   - "prediction-freeze tag contains four candidates incl. qwen2.5:3b; the working record was edited later, which must be disclosed"
-  - "Audit found slides 5, 7-9 and 11 needed corrections (adaptive result, Qwen vs Llama family wording, throughput window, p99 spread)"
+  - "Audit found a1/presentation 5, 7-9 and 11 needed corrections (adaptive result, Qwen vs Llama family wording, throughput window, p99 spread)"
   - "Reporting rule: distinguish measured, predicted, post-hoc estimate, and not-observed-within-range"
 ---
 
 # Codex Chat Summary (process record)
 
-Source: `docs/assignment-1-chat-summary.md`. It summarises one member's chat with an AI assistant (Codex) during A1. It records the process and does not replace the team's methodology.
+Source: `a1/docs/assignment-1-chat-summary.md`. It summarises one member's chat with an AI assistant (Codex) during A1. It records the process and does not replace the team's methodology.
 
 ## Roles in practice
 - [[Ridwan]]: JMeter load and stress testing, evidence, reconciliation.
@@ -36,7 +36,7 @@ Source: `docs/assignment-1-chat-summary.md`. It summarises one member's chat wit
 - [[Zong Han]]: requirements, workload model, predictions.
 
 > [!note] Team plan now matches
-> `docs/team-plan.md` was updated on 2026-11-13 to this split, with all five members recorded as equal contributors. See [[Team P1-3]].
+> `a1/docs/team-plan.md` was updated on 2026-11-13 to this split, with all five members recorded as equal contributors. See [[Team P1-3]].
 
 ## Notable events
 - **Branches:** work on a Ridwan branch, then `attempt-2` for adaptive stress. Tze Han's SUT evidence overlapped with Ridwan's untracked files; all 40 overlapping files were byte-identical and merged cleanly (commit `aa1c5c1`).
@@ -46,7 +46,7 @@ Source: `docs/assignment-1-chat-summary.md`. It summarises one member's chat wit
 - **Stress testing:** the original ramp found no limit, so the [[Adaptive Stress Test]] was built and found the 22–24/min bracket. 1,468 samples reconciled with zero missing IDs.
 
 ## Audit findings for the final deck
-- Slides 7–9 and 11 still described the old stress test ("no limit to 12/min, ~19/min estimate"). *Later marked done in `slides/pending-changes.md`.*
+- Slides 7–9 and 11 still described the old stress test ("no limit to 12/min, ~19/min estimate"). *Later marked done in `a1/presentation/pending-changes.md`.*
 - Slide 5 wrongly implied that equal Q4_K_M quantisation made size the only difference, but Qwen and Llama are different families.
 - Slide 9's `Done/min` window (first request → last completion) inflates throughput.
 - Slide 9 lacks spread for p99 and throughput.

@@ -13,7 +13,7 @@ related:
   - "[[Open-Loop Load Testing]]"
   - "[[Load Test Results]]"
 sources:
-  - "planning/workload-model.md"
+  - "a1/planning/workload-model.md"
 source_type: data
 author: "Team P1-3 (owner listed as Zong Han)"
 date_published: 2026-10-06
@@ -28,7 +28,7 @@ key_claims:
 
 # Workload Model (Slide 3)
 
-Source: `planning/workload-model.md`. Every figure is marked **Sourced** or **Estimated**.
+Source: `a1/planning/workload-model.md`. Every figure is marked **Sourced** or **Estimated**.
 
 ## Volume
 - **Client assumption:** a large UK retail bank, anchored on **Bank of Scotland plc** (Lloyds Banking Group) complaints for 1 Jul – 31 Dec 2025: **86,719** in-scope complaints (banking & cards 67,071 + home finance 12,223 + credit related 7,425). Sourced.
@@ -60,4 +60,4 @@ A correction made before the freeze replaced earlier figures that likely counted
 | Beyond-peak (2× peak) | 3.5 | 7 |
 
 > [!note] Pending decision
-> `slides/pending-changes.md` asks whether Slide 3 should explain why the volumes come from a UK bank while the tickets come from the US CFPB.
+> `a1/presentation/pending-changes.md` asks whether Slide 3 should explain why the volumes come from a UK bank while the tickets come from the US CFPB.

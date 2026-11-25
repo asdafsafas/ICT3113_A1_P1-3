@@ -25,5 +25,5 @@ Member of [[Team P1-3]]. Labelled Group A (rows 3000–3099) with [[Ridwan]]. La
 
 - Owns the repo and Docker scaffold, the [[Triage Service]], setup and architecture docs, and the golden-set merge ([[Golden Set Summary]]).
 - [[Workload Model]], [[Requirements]], the [[Prediction Record]] and accuracy testing ([[Accuracy Results]]).
-- Deck slides 1, 2, 3, 4, 6 and 10; final deck assembly.
+- Deck a1/presentation 1, 2, 3, 4, 6 and 10; final deck assembly.
 - Two of their reasoning notes were saved to the wrong rows (3020, 3086). Both were caught during resolution.

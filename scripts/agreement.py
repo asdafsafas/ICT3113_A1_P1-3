@@ -1,16 +1,16 @@
 """Compare annotators' label sheets: agreement statistics and a resolution sheet per labelling group.
 
     python scripts/agreement.py \
-        --group golden/labels/labels_Zong_Han.csv golden/labels/labels_Ridwan.csv \
-        --group golden/labels/labels_Tze_Han.csv golden/labels/labels_Kannan.csv golden/labels/labels_Natalie.csv
+        --group a1/golden/labels/labels_Zong_Han.csv a1/golden/labels/labels_Ridwan.csv \
+        --group a1/golden/labels/labels_Tze_Han.csv a1/golden/labels/labels_Kannan.csv a1/golden/labels/labels_Natalie.csv
 
 A group is the people who labelled the same rows (two or more). For each group:
 - Cohen's kappa for every pair of annotators in it;
 - Fleiss' kappa for the whole group (equals Cohen-style chance correction across 3+ raters);
-- golden/pairs/group_<names>.csv with every row all of them labelled.
+- a1/golden/pairs/group_<names>.csv with every row all of them labelled.
 Rows where everyone agrees get final_label pre-filled; the team fills in final_label (and a
 resolution note) for every disagreement, then runs build_golden.py.
-Also writes golden/agreement_summary.md.
+Also writes a1/golden/agreement_summary.md.
 """
 
 import argparse
@@ -20,7 +20,7 @@ from pathlib import Path
 
 from common import NONE_LABEL, REPO, md_table, read_csv, write_csv
 
-OUT_DIR = REPO / "golden" / "pairs"
+OUT_DIR = REPO / "a1" / "golden" / "pairs"
 
 
 def annotator(path):
@@ -125,7 +125,7 @@ def main():
                   if r["disagreements"] else "None.", ""]
         if r["partial"]:
             lines += [f"Rows not labelled by everyone in the group (excluded): {', '.join(map(str, r['partial']))}", ""]
-    summary = REPO / "golden" / "agreement_summary.md"
+    summary = REPO / "a1" / "golden" / "agreement_summary.md"
     summary.parent.mkdir(parents=True, exist_ok=True)
     summary.write_text("\n".join(lines), encoding="utf-8")
 

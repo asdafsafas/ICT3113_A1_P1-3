@@ -261,7 +261,7 @@ def main() -> int:
     jmeter = resolve_jmeter(args.jmeter)
     data = args.data.expanduser().resolve()
     check_ticket_data(data)
-    result_dir = REPO / "results" / "load" / MODEL_SLUG
+    result_dir = REPO / "a1" / "results" / "load" / MODEL_SLUG
     selected = [stage for stage in STAGES if stage.name in args.stages]
     frozen_digest = pinned_digest()
 

@@ -1,6 +1,6 @@
 """Build the fixed Assignment 2 speed-test workload (rows outside the golden set).
 
-    python scripts/a2_workload.py           # write a2/speed-workload/
+    python scripts/a2_workload.py           # write a2/design/speed-workload/
     python scripts/a2_workload.py --check   # verify the committed files still match
 
 Source: loadtest/data/tickets.tsv (rows 3200-3999, never part of the golden set).

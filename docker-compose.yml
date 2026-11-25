@@ -1,5 +1,5 @@
 # System under test: triage service + Ollama (CPU only).
-# The load generator (JMeter) must run on a DIFFERENT machine; see docs/load-testing.md.
+# The load generator (JMeter) must run on a DIFFERENT machine; see a1/docs/load-testing.md.
 name: triage
 
 services:

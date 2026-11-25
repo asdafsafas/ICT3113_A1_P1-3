@@ -28,7 +28,7 @@ An ICT3113 team of five. Its data rows are **3000–3999** of the course CFPB ex
 
 ## Members and roles
 
-`docs/team-plan.md` was updated on 2026-11-13 to record how the work actually split. **All five members contributed equally.**
+`a1/docs/team-plan.md` was updated on 2026-11-13 to record how the work actually split. **All five members contributed equally.**
 
 | Person | Labelling | Areas | Slides |
 |---|---|---|---|

@@ -2,14 +2,14 @@
 
     python scripts/a2_limits.py
 
-Re-scores the Assignment 1 per-ticket accuracy runs (results/accuracy/*.csv) on the TEST set only
-(even rows, a2/golden-split/test_set.csv). The brief allows this reuse for single models when the
+Re-scores the Assignment 1 per-ticket accuracy runs (a1/results/accuracy/*.csv) on the TEST set only
+(even rows, a2/design/golden-split/test_set.csv). The brief allows this reuse for single models when the
 digest, prompt, Ollama version and machine are unchanged; the report states that it was done.
 
   overall limit       = top model's test-set accuracy - 10 points
   per-category limit  = top model's test-set accuracy on that category - 15 points
 
-Writes a2/limits.json (read by the A2 accuracy report) and a2/limits.md.
+Writes a2/design/limits.json (read by the A2 accuracy report) and a2/design/limits.md.
 """
 
 import json
@@ -27,7 +27,7 @@ def main():
     scores = {m: score(test, a1_predictions(m)) for m in A1_RUNS}
     top = scores[TOP_MODEL]
     limits = {
-        "source": "Assignment 1 accuracy runs re-scored on a2/golden-split/test_set.csv",
+        "source": "Assignment 1 accuracy runs re-scored on a2/design/golden-split/test_set.csv",
         "top_model": TOP_MODEL,
         "top_model_run": A1_RUNS[TOP_MODEL],
         "test_tickets": top["n"],
@@ -83,7 +83,7 @@ def main():
     LIMITS_JSON.write_text(json.dumps(limits, indent=2) + "\n", encoding="utf-8", newline="\n")
     (A2 / "limits.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print("\n".join(lines))
-    print(f"Wrote {LIMITS_JSON.relative_to(REPO)} and a2/limits.md")
+    print(f"Wrote {LIMITS_JSON.relative_to(REPO)} and a2/design/limits.md")
 
 
 if __name__ == "__main__":

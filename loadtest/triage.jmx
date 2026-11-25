@@ -4,7 +4,7 @@
 
     jmeter -n -t loadtest/triage.jmx -q loadtest/triage.properties \
            -Jhost=<service-ip> -Jrate=6 -Jduration=10 \
-           -l results/load/<model>/6rpm_run1.jtl
+           -l a1/results/load/<model>/6rpm_run1.jtl
 
   Properties (-J):
     host, port        service address (default localhost:8000)

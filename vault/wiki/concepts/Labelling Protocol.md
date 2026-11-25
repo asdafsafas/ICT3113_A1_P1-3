@@ -22,7 +22,7 @@ aliases:
 
 # Labelling Protocol
 
-Source of truth: `labeler/protocol.json`, exported to `golden/PROTOCOL.md` by `scripts/export_protocol.py` (`--check` passes). Current version: **v0.3**.
+Source of truth: `labeler/protocol.json`, exported to `a1/golden/PROTOCOL.md` by `scripts/export_protocol.py` (`--check` passes). Current version: **v0.3**.
 
 **Tie-break (v0.1):** label the product or company the complaint is *mainly* about, not everything it mentions.
 

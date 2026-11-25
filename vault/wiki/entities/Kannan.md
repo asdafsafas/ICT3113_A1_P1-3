@@ -22,5 +22,5 @@ first_mentioned: "[[Project Docs]]"
 
 Member of [[Team P1-3]]. Labelled Group B (rows 3100–3199), with κ 0.826 with [[Tze Han]] and 0.745 with [[Natalie]].
 
-- Per the updated `docs/team-plan.md` (2026-11-13): independent labelling, Group B resolutions and full-deck review. Recorded as an equal contributor.
+- Per the updated `a1/docs/team-plan.md` (2026-11-13): independent labelling, Group B resolutions and full-deck review. Recorded as an equal contributor.
 - The original plan had them on accuracy testing; [[Zong Han]] did that in the end. See [[Accuracy Results]].

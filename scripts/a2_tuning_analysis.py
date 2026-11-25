@@ -10,7 +10,7 @@ and a rough mean latency from the A1 accuracy-run latencies.
 
 These are ESTIMATES for choosing a rule and its two settings. They are not results: every
 reported A2 number must come from the test set, measured through the running cascade.
-Writes a2/tuning-analysis.md.
+Writes a2/design/tuning-analysis.md.
 """
 
 from a2_common import (A2, CATEGORIES, REPO, SHORT, TOP_MODEL, a1_latency, a1_predictions, fmt_pct, score,

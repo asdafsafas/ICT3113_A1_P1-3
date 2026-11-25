@@ -24,6 +24,6 @@ first_mentioned: "[[Project Docs]]"
 
 Member of [[Team P1-3]]. Labelled Group A with [[Zong Han]] (Cohen's κ 0.735).
 
-- In practice, ran the **load-generator Mac**: [[Apache JMeter]] 5.6.3, official load matrix, initial stress test and the [[Adaptive Stress Test]]. Owns `docs/load-testing.md`, `docs/person3-jmeter-todo.md` and `docs/ridwan-branch-pr-plan.md`.
+- In practice, ran the **load-generator Mac**: [[Apache JMeter]] 5.6.3, official load matrix, initial stress test and the [[Adaptive Stress Test]]. Owns `a1/docs/load-testing.md`, `a1/docs/person3-jmeter-todo.md` and `a1/docs/ridwan-branch-pr-plan.md`.
 - Slides 7, 8 and 9. (The original plan had them on candidate models; that moved to [[Tze Han]].)
 - Author of the [[Codex Chat Summary]]. Edited slide 7 (commit `254e424`).

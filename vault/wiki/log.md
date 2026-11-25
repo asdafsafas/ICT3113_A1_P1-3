@@ -12,26 +12,26 @@ status: developing
 # Wiki Log
 
 ## [2026-11-13] ingest | A2 tooling (PRs #12, #13)
-- Sources: `docs/a2-playbook.md`, `a2/limits.md`, `a2/tuning-analysis.md`, `a2/speed-workload/README.md`, `a2/golden-split/SPLIT.md`
+- Sources: `a2/docs/a2-playbook.md`, `a2/design/limits.md`, `a2/design/tuning-analysis.md`, `a2/design/speed-workload/README.md`, `a2/design/golden-split/SPLIT.md`
 - Pages created: [[A2 Playbook]]
 - Pages updated: [[Cascade Classification]], [[Triage Service]], [[Evidence Reconciliation]], [[Assignment 2 Planning]], [[hot]], [[index]]
 - Key insight: on the tuning set, no escalation rule stays within the limits (overall 73.5%; Mortgage 85.0%) while beating the 7B alone. The 7B alone is the likely recommendation, but the cascade must still be built and measured.
 
 ## [2026-11-13] update | Run register filled
-- Repo change: `results/load/RUNS.md` filled with 40 rows (27 standard, 3 initial stress, 10 adaptive). Built from each JTL and reconciled against its dedicated service log. Orphan log and supplemental whole-day log noted.
+- Repo change: `a1/results/load/RUNS.md` filled with 40 rows (27 standard, 3 initial stress, 10 adaptive). Built from each JTL and reconciled against its dedicated service log. Orphan log and supplemental whole-day log noted.
 - Pages updated: [[Evidence Reconciliation]], [[Load Test Results]], [[hot]]
 - Team confirmed [[qwen2.5-3b]] has already been removed; recorded in [[hot]].
 
 ## [2026-11-13] update | Team resolutions of flagged contradictions
 - Repo changes:
-  - `docs/team-plan.md`: actual role split, all five recorded as equal contributors; timeline and hand-offs updated; actual freeze date added.
-  - `results/load/RUNS.md` and `results/archive/macos-attempt-2026-10-06/README.md`: "Windows" → the two Macs.
-  - `slides/pending-changes.md`: AI-assistance item moved to Done.
+  - `a1/docs/team-plan.md`: actual role split, all five recorded as equal contributors; timeline and hand-offs updated; actual freeze date added.
+  - `a1/results/load/RUNS.md` and `a1/results/archive/macos-attempt-2026-10-06/README.md`: "Windows" → the two Macs.
+  - `a1/presentation/pending-changes.md`: AI-assistance item moved to Done.
 - Pages updated: [[Test Environment]], [[Load Test Results]], [[Golden Set Summary]], [[Team P1-3]], [[Zong Han]], [[Ridwan]], [[Tze Han]], [[Kannan]], [[Natalie]], [[Codex Chat Summary]], [[Project Docs]], [[Assignment 2 Planning]], [[hot]], [[overview]]
 - Still open: post-freeze removal of [[qwen2.5-3b]]; empty run register.
 
 ## [2026-11-13] ingest | ICT3113_A1_P1-3 repository (initial batch)
-- Sources (repo-relative, read in place, not copied to `.raw/`): `ICT3113_Assignment_1.docx`, `ICT3113_Assignment_2 - Copy (1).pdf`, `README.md`, `docs/*.md`, `planning/*.md`, `golden/SUMMARY.md`, `golden/agreement_summary.md`, `golden/golden_set.csv`, `labeler/protocol.json`, `results/accuracy/comparison.md`, `results/load/**/*.jtl` (via `scripts/summarise_jtl.py`), `results/load/RUNS.md`, `results/load/qwen2.5-7b/adaptive-stress/adaptive-stress-summary.md`, `evidence/smoke/SUMMARY.md`, `models/models.lock.json`, `service/prompts/classify_v1.txt`, `.env.example`, `slides/pending-changes.md`
+- Sources (repo-relative, read in place, not copied to `.raw/`): `a1/brief/ICT3113_Assignment_1.docx`, `a2/brief/ICT3113_Assignment_2.pdf`, `README.md`, `docs/*.md`, `a1/planning/*.md`, `a1/golden/SUMMARY.md`, `a1/golden/agreement_summary.md`, `a1/golden/golden_set.csv`, `labeler/protocol.json`, `a1/results/accuracy/comparison.md`, `a1/results/load/**/*.jtl` (via `scripts/summarise_jtl.py`), `a1/results/load/RUNS.md`, `a1/results/load/qwen2.5-7b/adaptive-stress/adaptive-stress-summary.md`, `a1/evidence/smoke/SUMMARY.md`, `models/models.lock.json`, `service/prompts/classify_v1.txt`, `.env.example`, `a1/presentation/pending-changes.md`
 - Summaries: [[Assignment 1 Brief]], [[Assignment 2 Brief]], [[Workload Model]], [[Requirements]], [[Prediction Record]], [[Golden Set Summary]], [[Accuracy Results]], [[Load Test Results]], [[Adaptive Stress Test]], [[Smoke Tests]], [[Codex Chat Summary]], [[Project Docs]]
 - Pages created:
   - Entities: [[Team P1-3]], [[Zong Han]], [[Ridwan]], [[Tze Han]], [[Kannan]], [[Natalie]], [[qwen2.5-7b]], [[qwen2.5-0.5b]], [[llama3.2-1b]], [[qwen2.5-3b]], [[Ollama]], [[Apache JMeter]], [[Triage Service]], [[CFPB Consumer Complaint Database]]

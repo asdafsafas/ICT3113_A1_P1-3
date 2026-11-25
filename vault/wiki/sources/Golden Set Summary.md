@@ -13,8 +13,8 @@ related:
   - "[[Labelling Protocol]]"
   - "[[Inter-Annotator Agreement]]"
 sources:
-  - "golden/SUMMARY.md"
-  - "golden/agreement_summary.md"
+  - "a1/golden/SUMMARY.md"
+  - "a1/golden/agreement_summary.md"
   - "labeler/protocol.json"
 source_type: data
 author: "Team P1-3"
@@ -30,13 +30,13 @@ key_claims:
 
 # Golden Set Summary (Slide 6)
 
-Sources: `golden/SUMMARY.md`, `golden/agreement_summary.md`, `labeler/protocol.json`.
+Sources: `a1/golden/SUMMARY.md`, `a1/golden/agreement_summary.md`, `labeler/protocol.json`.
 
 ## Package
-- `golden/golden_set.csv`: **195 tickets**, rows 3000–3199.
-- `golden/excluded.csv`: **5 excluded** (no identifiable product: 3102, 3181, 3193 and two others).
+- `a1/golden/golden_set.csv`: **195 tickets**, rows 3000–3199.
+- `a1/golden/excluded.csv`: **5 excluded** (no identifiable product: 3102, 3181, 3193 and two others).
 - 5 independent label sheets committed in `39d4cc2` before any resolution. The agreement statistic and blank resolution sheets were committed in `50fbdbb`.
-- `golden/pairs/`: 49 of 49 disagreements have a final label and a resolution note.
+- `a1/golden/pairs/`: 49 of 49 disagreements have a final label and a resolution note.
 
 ## Agreement (see [[Inter-Annotator Agreement]])
 
@@ -62,4 +62,4 @@ Derived from the recall figures in [[Accuracy Results]]: Credit reporting 42 · 
 3. **3193**: a supervisor hung up and no product is mentioned → excluded.
 
 > [!note] Labels are the team's own (confirmed 2026-11-13)
-> Every label and every resolution was made by team members. An earlier AI-assistance line in `golden/SUMMARY.md` has been removed; the file now says resolutions were "redone and agreed upon as a group". The item is closed in `slides/pending-changes.md`, and Slide 12's wording stands.
+> Every label and every resolution was made by team members. An earlier AI-assistance line in `a1/golden/SUMMARY.md` has been removed; the file now says resolutions were "redone and agreed upon as a group". The item is closed in `a1/presentation/pending-changes.md`, and Slide 12's wording stands.

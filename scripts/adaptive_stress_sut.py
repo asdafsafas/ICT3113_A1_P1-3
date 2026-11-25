@@ -479,7 +479,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--results-dir",
         type=Path,
-        default=REPO / "results" / "load" / "qwen2.5-7b" / "adaptive-stress",
+        default=REPO / "a1" / "results" / "load" / "qwen2.5-7b" / "adaptive-stress",
     )
     return parser.parse_args()
 

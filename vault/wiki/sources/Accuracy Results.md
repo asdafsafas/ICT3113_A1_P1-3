@@ -14,10 +14,10 @@ related:
   - "[[Predictions vs Outcomes]]"
   - "[[Golden Test Set]]"
 sources:
-  - "results/accuracy/comparison.md"
-  - "results/accuracy/20261008T121229Z_qwen2.5-0.5b.md"
-  - "results/accuracy/20261008T121407Z_llama3.2-1b-instruct-q4_K_M.md"
-  - "results/accuracy/20261008T121609Z_qwen2.5-7b.md"
+  - "a1/results/accuracy/comparison.md"
+  - "a1/results/accuracy/20261008T121229Z_qwen2.5-0.5b.md"
+  - "a1/results/accuracy/20261008T121407Z_llama3.2-1b-instruct-q4_K_M.md"
+  - "a1/results/accuracy/20261008T121609Z_qwen2.5-7b.md"
 source_type: data
 author: "Team P1-3 (scripts/accuracy_compare.py)"
 date_published: 2026-10-08

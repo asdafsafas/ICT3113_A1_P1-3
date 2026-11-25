@@ -1,10 +1,35 @@
-# ICT3113 Assignment 1: Ticket Triage (Team P1-3)
+# ICT3113 Ticket Triage (Team P1-3)
 
-A ticket classification service for a financial complaints desk, running on CPU-only models in Docker, plus the tests that decide which model the client should deploy.
+A ticket classification service for a financial complaints desk, running on CPU-only models in
+Docker, plus the tests behind both assignments: choosing a model (Assignment 1) and then making
+triage faster without falling below the client's accuracy floor (Assignment 2).
 
-- **Who does what and when:** [docs/team-plan.md](docs/team-plan.md)
 - **All project docs** (setup, architecture, testing playbooks): [docs/README.md](docs/README.md)
+- **Who does what and when:** [a1/docs/team-plan.md](a1/docs/team-plan.md)
 - **Quick start** (needs Docker Desktop): `cp .env.example .env`, then `docker compose up -d --build`, then `python scripts/pull_models.py`. Details in [docs/setup.md](docs/setup.md).
+
+## Where things live
+
+The repository is split by assignment. Everything that runs — the service, the scripts, the JMeter
+plans, the model pins and the labelling app — stays at the root, because one system was used for
+both assignments.
+
+| | Assignment 1 | Assignment 2 |
+|---|---|---|
+| Brief | [a1/brief/](a1/brief/) | [a2/brief/](a2/brief/) |
+| Slide deck | [a1/presentation/Group03.pptx](a1/presentation/Group03.pptx) | [a2/presentation/Group03_A2.pptx](a2/presentation/Group03_A2.pptx) |
+| Documents | [a1/docs/](a1/docs/) | [a2/docs/](a2/docs/) |
+| Frozen predictions | [a1/planning/](a1/planning/) | [a2/planning/](a2/planning/) |
+| Design records | [a1/golden/](a1/golden/) (the golden set) | [a2/design/](a2/design/) (escalation rule, limits, split, workload) |
+| Evidence and results | [a1/results/](a1/results/), [a1/evidence/](a1/evidence/) | [a2/results/](a2/results/) |
+
+Shared at the root: `service/`, `scripts/`, `loadtest/`, `models/`, `labeler/`, `logs/service/`,
+`docker-compose.yml`. The full tree is in [docs/README.md](docs/README.md).
+
+The result: Assignment 1 recommended `qwen2.5:7b` (82.6% on the golden set). Assignment 2 tested
+two 1B→7B cascades against it; both met the accuracy limits but neither sustained the fixed arrival
+rate, so `qwen2.5:7b` alone remains the recommendation. See
+[a2/presentation/Group03_A2.pptx](a2/presentation/Group03_A2.pptx).
 
 ---
 

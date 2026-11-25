@@ -1,9 +1,9 @@
 """Compare accuracy runs across models (Slide 10) and check them against R4/R5.
 
-    python scripts/accuracy_compare.py                         # latest run per model in results/accuracy/
-    python scripts/accuracy_compare.py results/accuracy/a.csv results/accuracy/b.csv
+    python scripts/accuracy_compare.py                         # latest run per model in a1/results/accuracy/
+    python scripts/accuracy_compare.py a1/results/accuracy/a.csv a1/results/accuracy/b.csv
 
-Reads the per-ticket CSVs written by accuracy_test.py and writes results/accuracy/comparison.md:
+Reads the per-ticket CSVs written by accuracy_test.py and writes a1/results/accuracy/comparison.md:
 overall accuracy, per-category recall and precision, R4 (overall >= 80%) and R5 (every category
 >= 70% recall) verdicts, and single-request latency (p50/p95 of successful requests).
 """
@@ -13,8 +13,8 @@ from pathlib import Path
 
 from common import CATEGORIES, REPO, md_table, percentile, read_csv
 
-RESULTS = REPO / "results" / "accuracy"
-R4_MIN, R5_MIN = 0.80, 0.70  # planning/requirements.md
+RESULTS = REPO / "a1" / "results" / "accuracy"
+R4_MIN, R5_MIN = 0.80, 0.70  # a1/planning/requirements.md
 
 
 def latest_per_model():
@@ -85,7 +85,7 @@ def main():
         "## Per-category precision (share of each predicted category that was right)", "",
         md_table(["Category"] + [r["model"] for r in runs],
                  [[c] + [pct(r["precision"][c]) for r in runs] for c in CATEGORIES]), "",
-        "Confusion matrices: see each run's own report (`results/accuracy/<run>.md`).", "",
+        "Confusion matrices: see each run's own report (`a1/results/accuracy/<run>.md`).", "",
     ]
     out = RESULTS / "comparison.md"
     out.parent.mkdir(parents=True, exist_ok=True)

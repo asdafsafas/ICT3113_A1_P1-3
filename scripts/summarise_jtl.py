@@ -1,9 +1,9 @@
 """Summarise JMeter result files: p50/p95/p99, throughput and error rate, with the spread across runs.
 
-    python scripts/summarise_jtl.py results/load                  # every .jtl under the folder
-    python scripts/summarise_jtl.py results/load --skip-s 60      # ignore the first 60 s of each run (warm-up)
+    python scripts/summarise_jtl.py a1/results/load                  # every .jtl under the folder
+    python scripts/summarise_jtl.py a1/results/load --skip-s 60      # ignore the first 60 s of each run (warm-up)
 
-Naming convention (see docs/load-testing.md): results/load/<model>/<rate>rpm_run<N>.jtl
+Naming convention (see a1/docs/load-testing.md): a1/results/load/<model>/<rate>rpm_run<N>.jtl
 Runs of the same configuration (same folder, same name apart from _runN) are grouped;
 the table shows the mean across runs and the min-max range.
 Latency percentiles are over successful samples; failures count only towards the error rate.

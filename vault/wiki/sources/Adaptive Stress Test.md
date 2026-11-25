@@ -14,9 +14,9 @@ related:
   - "[[Ollama Bottleneck]]"
   - "[[qwen2.5-7b]]"
 sources:
-  - "docs/adaptive-stress-test.md"
-  - "results/load/qwen2.5-7b/adaptive-stress/adaptive-stress-summary.md"
-  - "docs/actual-jmeter-test.md"
+  - "a1/docs/adaptive-stress-test.md"
+  - "a1/results/load/qwen2.5-7b/adaptive-stress/adaptive-stress-summary.md"
+  - "a1/docs/actual-jmeter-test.md"
 source_type: data
 author: "Team P1-3 (Ridwan: JMeter side; Tze Han: SUT side)"
 date_published: 2026-10-09
@@ -62,7 +62,7 @@ Errors were 0% in every row. Search p95 stayed ≤ 0.6 s throughout, so the pred
 
 ## Interpretation
 - The generated summary reports a **bracket: > 22 and ≤ 24/min**.
-- `docs/actual-jmeter-test.md` asks the slides to use the **more cautious wording**: 20/min sustained, 22/min mixed, 24/min overloaded twice. Keep the raw decision record unchanged.
+- `a1/docs/actual-jmeter-test.md` asks the a1/presentation to use the **more cautious wording**: 20/min sustained, 22/min mixed, 24/min overloaded twice. Keep the raw decision record unchanged.
 - The earlier `adaptive_14rpm_s7_run1` had connection failures and socket timeouts. It is kept as diagnostic evidence and excluded from the conclusion. An orphan `service-adaptive_20rpm_s7_run2.jsonl` has no matching JTL and must not be reported.
 
 > [!key-insight] Prediction was ~2.4× too pessimistic

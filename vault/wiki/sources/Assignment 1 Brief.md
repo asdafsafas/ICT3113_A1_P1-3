@@ -14,7 +14,7 @@ related:
   - "[[Golden Test Set]]"
   - "[[Prediction Freeze]]"
 sources:
-  - "ICT3113_Assignment_1.docx"
+  - "a1/brief/ICT3113_Assignment_1.docx"
 source_type: paper
 author: "ICT3113 course staff"
 date_published: 2026-09-01
@@ -29,7 +29,7 @@ key_claims:
 
 # Assignment 1 Brief: Performance Requirements & Testing
 
-**Worth:** 15% · **Due:** 23:59 Fri 9 Oct 2026 (Week 6) · **Deliverable:** `Group03.pptx` (≤ 12 slides) + supporting files. Repo file: `ICT3113_Assignment_1.docx`.
+**Worth:** 15% · **Due:** 23:59 Fri 9 Oct 2026 (Week 6) · **Deliverable:** `Group03.pptx` (≤ 12 a1/presentation) + supporting files. Repo file: `a1/brief/ICT3113_Assignment_1.docx`.
 
 ## Scenario
 A financial services client wants complaint tickets classified automatically into 7 categories (see [[Ticket Categories]]). **Constraint:** no public model API. Inference must run on client-controlled, **CPU-only** hardware. The brief frames it as a constraint problem: *what should the client deploy, and what service quality can you promise?*

@@ -4,11 +4,11 @@ Run it ON THE SUT MAC (it reads the service log in logs/service/ to see which ti
 
     python3 scripts/a2_accuracy.py --config cascade-A                 # test set (what is reported)
     python3 scripts/a2_accuracy.py --config cascade-A --split tuning  # tuning set (design only)
-    python3 scripts/a2_accuracy.py --report results/a2/accuracy/<run>.csv   # re-score a finished run
+    python3 scripts/a2_accuracy.py --report a2/results/accuracy/<run>.csv   # re-score a finished run
 
 Uses whatever configuration the service is running (.env). Tickets are sent one at a time; this
-measures accuracy, not speed. Writes results/a2/accuracy/<timestamp>_<config>_<split>.csv and .md:
-overall accuracy (count and %), per-category accuracy against the A2 limits (a2/limits.json),
+measures accuracy, not speed. Writes a2/results/accuracy/<timestamp>_<config>_<split>.csv and .md:
+overall accuracy (count and %), per-category accuracy against the A2 limits (a2/design/limits.json),
 a confusion matrix and, for a cascade, how many tickets escalated and the accuracy of escalated
 and non-escalated tickets separately. A stopped run continues with --resume <csv>.
 """

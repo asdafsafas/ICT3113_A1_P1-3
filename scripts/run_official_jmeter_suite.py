@@ -322,7 +322,7 @@ def main() -> int:
     data = args.data.expanduser().resolve()
     check_ticket_data(data)
     slug = model_slug(args.model)
-    result_dir = REPO / "results" / "load" / slug
+    result_dir = REPO / "a1" / "results" / "load" / slug
     selected = [config for config in CONFIGURATIONS if config.name in args.configs]
 
     print(f"Model:       {args.model}")
@@ -387,7 +387,7 @@ def main() -> int:
             if args.dry_run:
                 continue
 
-            print("\nOn the SUT Mac, complete Section 6 of docs/actual-jmeter-test.md:")
+            print("\nOn the SUT Mac, complete Section 6 of a1/docs/actual-jmeter-test.md:")
             print("  1. Restart Ollama and triage; recreate the empty database.")
             print("  2. Warm with invented text, then clear only the warm-up database row.")
             print(f"  3. Confirm /health reports {args.model} and the frozen digest.")
@@ -435,7 +435,7 @@ def main() -> int:
     if args.dry_run:
         print("Dry run only: JMeter was not executed and no evidence was written.")
     else:
-        print("Run the summary commands in Section 12 and update results/load/RUNS.md.")
+        print("Run the summary commands in Section 12 and update a1/results/load/RUNS.md.")
     return 0
 
 

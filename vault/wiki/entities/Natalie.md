@@ -22,5 +22,5 @@ first_mentioned: "[[Project Docs]]"
 
 Member of [[Team P1-3]]. Labelled Group B, with κ 0.763 with [[Tze Han]] and 0.745 with [[Kannan]].
 
-- Per the updated `docs/team-plan.md` (2026-11-13): independent labelling, Group B resolutions, full-deck review, and **neutral tie-breaker** for Group A (they had not seen rows 3000–3099). Recorded as an equal contributor.
+- Per the updated `a1/docs/team-plan.md` (2026-11-13): independent labelling, Group B resolutions, full-deck review, and **neutral tie-breaker** for Group A (they had not seen rows 3000–3099). Recorded as an equal contributor.
 - The original plan had them on the [[Workload Model]] and [[Requirements]]; [[Zong Han]] did those in the end.

@@ -7,7 +7,7 @@
 
      Restarts Ollama, loads each model, then sends invented tickets to each model in turn and
      checks that no call has to reload its model (Ollama's load_duration stays small) and that
-     `ollama ps` lists every model. Evidence goes to results/a2/memory-check/<models>/.
+     `ollama ps` lists every model. Evidence goes to a2/results/memory-check/<models>/.
 
   2. Agent for the speed test: the load-generator Mac (scripts/run_a2_speed.py) calls it
      before and after every run.
@@ -17,14 +17,14 @@
 
      prepare: restart Ollama (clears its prompt cache; no model loaded) -> wait for /health ->
               check the configuration and digests -> send the 3 fixed warm-up tickets one at a time
-              (a2/speed-workload/warmup_tickets.tsv; timings thrown away) -> send one warm-up call
+              (a2/design/speed-workload/warmup_tickets.tsv; timings thrown away) -> send one warm-up call
               straight to every model the configuration uses, so a cascade's large model is warm
               too -> check `ollama ps` lists every model -> record GET /stats -> start docker stats.
      finish:  stop docker stats -> `ollama ps` again -> record GET /stats -> copy the service-log
               lines for the run's request IDs -> return all evidence to the load-generator Mac.
 
 The agent binds to localhost unless --bind is given; use it only on a trusted network.
-Its own copy of the evidence goes to results/a2/sut-copy/ (git-ignored); the load-generator Mac
+Its own copy of the evidence goes to a2/results/sut-copy/ (git-ignored); the load-generator Mac
 commits the authoritative copy.
 """
 
@@ -47,7 +47,7 @@ from pathlib import Path
 from typing import Any
 
 REPO = Path(__file__).resolve().parents[1]
-WARMUP = REPO / "a2" / "speed-workload" / "warmup_tickets.tsv"
+WARMUP = REPO / "a2" / "design" / "speed-workload" / "warmup_tickets.tsv"
 SMOKE = REPO / "models" / "smoke-tickets.tsv"  # invented tickets, never dataset rows
 PROMPT = REPO / "service" / "prompts" / "classify_v1.txt"
 SERVICE = "http://127.0.0.1:8000"
@@ -186,7 +186,7 @@ class Sut:
 # ---------------------------------------------------------------------------------------------
 
 def memory_check(models: list[str], rounds: int, reload_ms: float) -> int:
-    out_dir = REPO / "results" / "a2" / "memory-check" / "+".join(m.replace(":", "-") for m in models)
+    out_dir = REPO / "a2" / "results" / "memory-check" / "+".join(m.replace(":", "-") for m in models)
     if out_dir.exists() and any(out_dir.iterdir()):
         raise SystemExit(f"Evidence already exists in {out_dir}; move it before re-running.")
     sut = Sut(out_dir / "audit.jsonl")
@@ -480,7 +480,7 @@ def main() -> int:
     a.add_argument("--port", type=int, default=8766)
     a.add_argument("--token", default=os.environ.get("A2_AGENT_TOKEN"))
     a.add_argument("--stats-interval", type=float, default=5.0)
-    a.add_argument("--results-dir", type=Path, default=REPO / "results" / "a2" / "sut-copy")
+    a.add_argument("--results-dir", type=Path, default=REPO / "a2" / "results" / "sut-copy")
     args = ap.parse_args()
     if not (REPO / "docker-compose.yml").is_file():
         raise SystemExit("Run from a clone of the repository (docker-compose.yml not found).")

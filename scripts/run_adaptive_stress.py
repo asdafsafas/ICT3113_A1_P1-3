@@ -96,7 +96,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=REPO / "results" / "load" / MODEL_SLUG / "adaptive-stress",
+        default=REPO / "a1" / "results" / "load" / MODEL_SLUG / "adaptive-stress",
     )
     parser.add_argument(
         "--dry-run",

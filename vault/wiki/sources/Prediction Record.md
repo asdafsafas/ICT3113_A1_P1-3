@@ -13,7 +13,7 @@ related:
   - "[[Predictions vs Outcomes]]"
   - "[[Ollama Bottleneck]]"
 sources:
-  - "planning/prediction-record.md"
+  - "a1/planning/prediction-record.md"
 source_type: data
 author: "Team P1-3 (compiled by Ridwan per team-plan)"
 date_published: 2026-10-06
@@ -28,13 +28,13 @@ key_claims:
 
 # Prediction Record (Slide 11)
 
-Source: `planning/prediction-record.md`. Frozen at annotated tag **`prediction-freeze`**, committed 2026-10-06 15:35 SGT together with the golden set, the prompt and the model pins. See [[Prediction Freeze]].
+Source: `a1/planning/prediction-record.md`. Frozen at annotated tag **`prediction-freeze`**, committed 2026-10-06 15:35 SGT together with the golden set, the prompt and the model pins. See [[Prediction Freeze]].
 
 > [!contradiction] Edited after the freeze
 > The tagged version lists **four** candidates, including [[qwen2.5-3b]]. The working copy was edited after testing began to remove the 3B model. The brief says the record "cannot be revised afterwards", so the submission must disclose this and point to the tag (see [[Codex Chat Summary]]).
 
 ## Basis
-- Prototype smoke tests (5 Oct): one invented 136-char ticket per model through Tze Han's *prototype* service, whose prompt was 1,240 chars. See `evidence/smoke-prototype/`.
+- Prototype smoke tests (5 Oct): one invented 136-char ticket per model through Tze Han's *prototype* service, whose prompt was 1,240 chars. See `a1/evidence/smoke-prototype/`.
 - Real-service [[Smoke Tests]] (6 Oct): 6 invented tickets per model.
 - Latency method: the measured time per prompt token × (chars ÷ 4 + **272** instruction tokens). The queue was modelled as M/G/1.
 - **Known bias, stated in the record:** the 272 tokens come from the prototype prompt. `classify_v1.txt` is about ⅓ that length, so the method overstates latency by about 0.3 s for 0.5B/1B and 1.9 s for 7B.

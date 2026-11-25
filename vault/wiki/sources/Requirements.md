@@ -13,7 +13,7 @@ related:
   - "[[Misrouting vs Speed Position]]"
   - "[[Predictions vs Outcomes]]"
 sources:
-  - "planning/requirements.md"
+  - "a1/planning/requirements.md"
 source_type: data
 author: "Team P1-3 (owner listed as Zong Han)"
 date_published: 2026-10-06
@@ -27,7 +27,7 @@ key_claims:
 
 # Performance and Accuracy Requirements (Slide 4)
 
-Source: `planning/requirements.md`. The team's stated position, explained in [[Misrouting vs Speed Position]], is that **a misrouted ticket costs more than a slow one**.
+Source: `a1/planning/requirements.md`. The team's stated position, explained in [[Misrouting vs Speed Position]], is that **a misrouted ticket costs more than a slow one**.
 
 | ID | Requirement | Load condition | Basis |
 |---|---|---|---|

@@ -13,8 +13,8 @@ related:
   - "[[Ollama Bottleneck]]"
   - "[[Test Environment]]"
 sources:
-  - "evidence/smoke/SUMMARY.md"
-  - "evidence/smoke-prototype/"
+  - "a1/evidence/smoke/SUMMARY.md"
+  - "a1/evidence/smoke-prototype/"
 source_type: data
 author: "Team P1-3 (scripts/smoke_sut.py)"
 date_published: 2026-10-06
@@ -29,7 +29,7 @@ key_claims:
 
 # Smoke Tests (pre-freeze evidence)
 
-`evidence/smoke/SUMMARY.md` was generated 2026-10-06 by `scripts/smoke_sut.py` (git `7361d77`). It sent 6 **invented** tickets per model, one at a time, after a restart and a warm-up.
+`a1/evidence/smoke/SUMMARY.md` was generated 2026-10-06 by `scripts/smoke_sut.py` (git `7361d77`). It sent 6 **invented** tickets per model, one at a time, after a restart and a warm-up.
 
 ## Fitted single-request latency (`a + b × chars`)
 
@@ -47,5 +47,5 @@ Prompt evaluation dominates: on the 7B it took 4,596 ms of the 5,178 ms Ollama t
 > [!note] Relevance to Assignment 2
 > The 7B plus either small model uses about 5.5–6.1 GiB, which should fit in the 9.7 GiB Docker VM together. However, `OLLAMA_MAX_LOADED_MODELS=1` would force an unload on every escalation. See [[Assignment 2 Planning]].
 
-## Prototype smoke tests (`evidence/smoke-prototype/`)
+## Prototype smoke tests (`a1/evidence/smoke-prototype/`)
 These ran 5 Oct through Tze Han's prototype service. Its prompt included category definitions (1,240 chars, ~300 tokens). They also covered `qwen2.5:3b` ([[qwen2.5-3b]]) and a `qwen2.5-0.5b_ac` run on AC power. The [[Prediction Record]]'s latency estimates were derived from these, hence its known bias.

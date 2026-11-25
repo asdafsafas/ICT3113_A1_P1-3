@@ -1,13 +1,13 @@
 """Split the frozen golden set into the Assignment 2 tuning and test sets.
 
-    python scripts/split_golden.py           # write a2/golden-split/
+    python scripts/split_golden.py           # write a2/design/golden-split/
     python scripts/split_golden.py --check   # verify the committed split still matches
 
 Rule from the Assignment 2 brief (Step 1): sort the golden-set tickets by row number;
 odd rows are the tuning set, even rows are the test set. The tuning set is used to design
 the escalation rule; every reported accuracy number comes from the test set only.
 
-The golden set itself (golden/golden_set.csv) is frozen at tag `prediction-freeze` and is
+The golden set itself (a1/golden/golden_set.csv) is frozen at tag `prediction-freeze` and is
 only read here, never modified. The source file's SHA-256 is recorded in SPLIT.md so the
 split can be traced to the frozen labels.
 """
@@ -65,7 +65,7 @@ def summary(tuning, test, sha):
         "**even rows = test set**. The tuning set is used to design and adjust the escalation rule. "
         "Every reported A2 accuracy number uses the test set only.",
         "",
-        f"**Source:** `golden/golden_set.csv`, unchanged since tag `prediction-freeze`. "
+        f"**Source:** `a1/golden/golden_set.csv`, unchanged since tag `prediction-freeze`. "
         f"SHA-256 `{sha}`.",
         "",
         "**Caveat (from the brief):** every model already ran on the full golden set in Assignment 1, so the test "

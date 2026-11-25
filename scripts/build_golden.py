@@ -1,4 +1,4 @@
-"""Build golden/golden_set.csv from the resolved pair sheets in golden/pairs/.
+"""Build a1/golden/golden_set.csv from the resolved pair sheets in a1/golden/pairs/.
 
     python scripts/build_golden.py
 
@@ -11,7 +11,7 @@ from collections import Counter
 
 from common import CATEGORIES, REPO, md_table, read_csv, write_csv
 
-PAIRS = REPO / "golden" / "pairs"
+PAIRS = REPO / "a1" / "golden" / "pairs"
 
 
 def main():
@@ -44,15 +44,15 @@ def main():
         raise SystemExit(1)
 
     golden.sort(key=lambda g: g["row"])
-    write_csv(REPO / "golden" / "golden_set.csv", golden, ["row", "label"])
-    write_csv(REPO / "golden" / "excluded.csv", sorted(excluded, key=lambda e: e["row"]), ["row", "reason"])
+    write_csv(REPO / "a1" / "golden" / "golden_set.csv", golden, ["row", "label"])
+    write_csv(REPO / "a1" / "golden" / "excluded.csv", sorted(excluded, key=lambda e: e["row"]), ["row", "reason"])
 
     counts = Counter(g["label"] for g in golden)
     print(md_table(["Category", "Tickets"], [[c, counts.get(c, 0)] for c in CATEGORIES] + [["**Total**", len(golden)]]))
-    print(f"\nExcluded: {len(excluded)}. Wrote golden/golden_set.csv and golden/excluded.csv")
+    print(f"\nExcluded: {len(excluded)}. Wrote a1/golden/golden_set.csv and a1/golden/excluded.csv")
     if not 150 <= len(golden) <= 200:
         print(f"WARNING: the brief requires 150-200 golden tickets; you have {len(golden)}.")
-    print("\nNext: commit golden/ and planning/prediction-record.md, then tag the commit (see docs/golden-set.md).")
+    print("\nNext: commit a1/golden/ and a1/planning/prediction-record.md, then tag the commit (see a1/docs/golden-set.md).")
 
 
 if __name__ == "__main__":

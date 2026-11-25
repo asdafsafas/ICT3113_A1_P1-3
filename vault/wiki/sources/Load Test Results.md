@@ -14,7 +14,7 @@ related:
   - "[[Adaptive Stress Test]]"
   - "[[Candidate Model Comparison]]"
 sources:
-  - "results/load/"
+  - "a1/results/load/"
   - "scripts/summarise_jtl.py"
 source_type: data
 author: "Team P1-3; table generated at ingest by scripts/summarise_jtl.py"
@@ -29,7 +29,7 @@ key_claims:
 
 # Load Test Results (Slide 9)
 
-There is **no committed summary file**. At ingest (2026-11-13) this table was produced by running `scripts/summarise_jtl.py results/load --label ...` over the raw `.jtl` files, with no `--skip-s`. Values are the mean (min–max) across 3 runs, and each run is 10 min.
+There is **no committed summary file**. At ingest (2026-11-13) this table was produced by running `scripts/summarise_jtl.py a1/results/load --label ...` over the raw `.jtl` files, with no `--skip-s`. Values are the mean (min–max) across 3 runs, and each run is 10 min.
 
 ## POST /tickets, standard matrix
 
@@ -64,4 +64,4 @@ No limit was found, so the team ran the [[Adaptive Stress Test]].
 - Offered rates drift from the targets (e.g. 0.5B peak 1.91 vs 1.73) because random arrivals over short runs vary.
 
 > [!note] Run register
-> All runs were on the two MacBooks. `results/load/RUNS.md` was filled on 2026-11-13 with all 40 runs. Standard runs took place on 7 Oct (0.5B, 1B) and 8 Oct (7B); every standard run is complete and reconciles. See [[Evidence Reconciliation]].
+> All runs were on the two MacBooks. `a1/results/load/RUNS.md` was filled on 2026-11-13 with all 40 runs. Standard runs took place on 7 Oct (0.5B, 1B) and 8 Oct (7B); every standard run is complete and reconciles. See [[Evidence Reconciliation]].

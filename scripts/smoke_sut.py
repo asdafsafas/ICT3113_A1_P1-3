@@ -14,11 +14,11 @@ For each model it:
   2. checks /health reports the model with the digest pinned in models.lock.json,
   3. sends one warm-up ticket, then the six smoke tickets one at a time,
   4. samples `docker stats` (CPU %, memory) about once a second while the tickets run,
-  5. writes evidence to evidence/smoke/<model>/ and a summary to evidence/smoke/SUMMARY.md.
+  5. writes evidence to a1/evidence/smoke/<model>/ and a summary to a1/evidence/smoke/SUMMARY.md.
 
 The summary fits latency = a + b x characters per model, so single-request latency at the
 golden set's p50 and p95 ticket lengths is measured on THIS service and prompt rather than
-extrapolated from elsewhere. Commit evidence/smoke/ before the prediction-record freeze.
+extrapolated from elsewhere. Commit a1/evidence/smoke/ before the prediction-record freeze.
 
 Afterwards .env is restored, and the smoke tickets remain in the database: reset the
 data volume before official runs, as the JMeter playbook already says.
@@ -39,7 +39,7 @@ from common import REPO, load_narratives, percentile
 LOCK = REPO / "models" / "models.lock.json"
 TICKETS = REPO / "models" / "smoke-tickets.tsv"
 ENV = REPO / ".env"
-OUT = REPO / "evidence" / "smoke"
+OUT = REPO / "a1" / "evidence" / "smoke"
 LOG_DIR = REPO / "logs" / "service"
 GOLDEN_XLSX = REPO / "ict3113_ticket_P1-3.xlsx"
 # Warm-up text is deliberately different from every smoke ticket, so no measured

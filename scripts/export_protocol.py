@@ -1,4 +1,4 @@
-"""Write the readable labelling protocol (golden/PROTOCOL.md) from labeler/protocol.json.
+"""Write the readable labelling protocol (a1/golden/PROTOCOL.md) from labeler/protocol.json.
 
     python scripts/export_protocol.py           # regenerate after every protocol.json change
     python scripts/export_protocol.py --check   # exit 1 if PROTOCOL.md is out of date
@@ -15,7 +15,7 @@ import sys
 from common import NONE_LABEL, REPO
 
 SOURCE = REPO / "labeler" / "protocol.json"
-OUT = REPO / "golden" / "PROTOCOL.md"
+OUT = REPO / "a1" / "golden" / "PROTOCOL.md"
 
 
 def cell(text):

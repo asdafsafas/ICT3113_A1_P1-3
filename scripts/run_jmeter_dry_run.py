@@ -2,7 +2,7 @@
 
 The default ``--mock`` mode starts a local mock triage service, runs JMeter,
 checks the resulting JTL columns, and reconciles request IDs with the mock
-service log. Output is written below ``results/dry-run`` and ignored by Git.
+service log. Output is written below ``a1/results/dry-run`` and ignored by Git.
 
 Examples:
 
@@ -106,7 +106,7 @@ def main():
     parser.add_argument("--drain", type=float, default=0.05, help="minutes allowed for in-flight requests to finish")
     parser.add_argument("--data", default=str(DEFAULT_DATA))
     parser.add_argument("--jmeter", help="JMeter executable; otherwise JMETER_BIN or PATH is used")
-    parser.add_argument("--output-dir", help="must be empty; defaults below results/dry-run")
+    parser.add_argument("--output-dir", help="must be empty; defaults below a1/results/dry-run")
     args = parser.parse_args()
 
     jmeter = resolve_jmeter(args.jmeter)
@@ -117,7 +117,7 @@ def main():
         raise SystemExit("--rate, --duration and --drain must be greater than zero")
 
     timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    output = Path(args.output_dir).expanduser().resolve() if args.output_dir else REPO / "results" / "dry-run" / timestamp
+    output = Path(args.output_dir).expanduser().resolve() if args.output_dir else REPO / "a1" / "results" / "dry-run" / timestamp
     if output.exists() and any(output.iterdir()):
         raise SystemExit(f"Output directory is not empty: {output}")
     output.mkdir(parents=True, exist_ok=True)

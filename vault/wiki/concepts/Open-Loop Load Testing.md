@@ -26,7 +26,7 @@ aliases:
 
 **Open-loop** means requests arrive at a controlled rate whether or not earlier ones have finished. **Closed-loop** (N threads, each waiting for its response) self-throttles when the server slows, which hides queue build-up. The brief **rejects closed-loop results** as evidence.
 
-## Our A1 playbook (summary of `docs/actual-jmeter-test.md`)
+## Our A1 playbook (summary of `a1/docs/actual-jmeter-test.md`)
 1. **Two machines:** the load generator and the SUT on the same network.
 2. **Stop gate:** freeze tag present, digests verified (`pull_models.py --check`), `OLLAMA_NUM_PARALLEL=1` confirmed, `tickets.tsv` = rows 3200–3999.
 3. **Before every run:** restart Ollama, warm up with invented text, delete the warm-up DB row, start `docker stats` to a per-run CSV.

@@ -14,7 +14,7 @@ related:
   - "[[Cascade Classification]]"
   - "[[Assignment 2 Planning]]"
 sources:
-  - "ICT3113_Assignment_2 - Copy (1).pdf"
+  - "a2/brief/ICT3113_Assignment_2.pdf"
 source_type: paper
 author: "ICT3113 course staff"
 date_published: 2026-11-01
@@ -29,7 +29,7 @@ key_claims:
 
 # Assignment 2 Brief: Fast Triage Within an Accuracy Floor
 
-**Worth:** 20% · **Due:** 23:59 Fri 27 Nov 2026 · **Deliverable:** `Group03_A2.pptx` (≤ 8 slides) plus the prediction record, the written escalation rule, and the list of row numbers used for the speed test. Repo file: `ICT3113_Assignment_2 - Copy (1).pdf` (untracked in git as of 2026-11-13).
+**Worth:** 20% · **Due:** 23:59 Fri 27 Nov 2026 · **Deliverable:** `Group03_A2.pptx` (≤ 8 a1/presentation) plus the prediction record, the written escalation rule, and the list of row numbers used for the speed test. Repo file: `a2/brief/ICT3113_Assignment_2.pdf` (untracked in git as of 2026-11-13).
 
 ## What changed
 The client now cares mostly about **speed** and accepts lower accuracy within limits. The constraints are unchanged (CPU-only, no hosted APIs). The **same machine, CPU and RAM as Assignment 1** must be used.

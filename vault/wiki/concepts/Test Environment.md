@@ -37,6 +37,6 @@ aliases:
 Laptop thermal throttling, battery vs AC power (there was a `_ac` smoke run), Wi-Fi, background apps. ARM laptop vs the client's x86 servers: more cores, but server CPUs often have lower clocks.
 
 > [!note] Resolved 2026-11-13: MacBooks
-> The team confirmed that **every official load test ran on the two MacBooks**. The "Windows" wording in `results/load/RUNS.md` and the archive README was wrong and has been corrected. The archived `macos-attempt-2026-10-06` was the first attempt on the same Macs, retired because its resource-statistics CSVs were missing.
+> The team confirmed that **every official load test ran on the two MacBooks**. The "Windows" wording in `a1/results/load/RUNS.md` and the archive README was wrong and has been corrected. The archived `macos-attempt-2026-10-06` was the first attempt on the same Macs, retired because its resource-statistics CSVs were missing.
 >
 > For A2 (same machine, CPU and RAM), the SUT is **Tze Han's M5 MacBook Pro** with the Docker VM at 10 CPUs and 9.7 GiB.

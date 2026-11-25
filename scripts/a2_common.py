@@ -9,11 +9,11 @@ from pathlib import Path
 from common import CATEGORIES, REPO, percentile, read_csv  # noqa: F401  (re-exported)
 
 A2 = REPO / "a2"
-SPLIT_DIR = A2 / "golden-split"
-WORKLOAD_DIR = A2 / "speed-workload"
-LIMITS_JSON = A2 / "limits.json"
-RESULTS = REPO / "results" / "a2"
-A1_ACCURACY = REPO / "results" / "accuracy"
+SPLIT_DIR = A2 / "design" / "golden-split"
+WORKLOAD_DIR = A2 / "design" / "speed-workload"
+LIMITS_JSON = A2 / "design" / "limits.json"
+RESULTS = REPO / "a2" / "results"
+A1_ACCURACY = REPO / "a1" / "results" / "accuracy"
 TOP_MODEL = "qwen2.5:7b"
 A1_RUNS = {  # Assignment 1 accuracy runs (per-ticket CSVs), reusable for single models in A2
     "qwen2.5:0.5b": "20261008T121229Z_qwen2.5-0.5b.csv",
@@ -64,7 +64,7 @@ def write_tsv_tickets(path, tickets):
 
 
 def score(golden, predicted):
-    """Overall and per-category accuracy. golden/predicted: {row: label}. Missing predictions count as wrong."""
+    """Overall and per-category accuracy. a1/golden/predicted: {row: label}. Missing predictions count as wrong."""
     rows = sorted(golden)
     right = sum(predicted.get(r) == golden[r] for r in rows)
     per = {}

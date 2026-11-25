@@ -35,8 +35,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 LOCK_PATH = REPO / "models" / "models.lock.json"
-GOLDEN_PATH = REPO / "golden" / "golden_set.csv"
-RESULTS_DIR = REPO / "results" / "accuracy"
+GOLDEN_PATH = REPO / "a1" / "golden" / "golden_set.csv"
+RESULTS_DIR = REPO / "a1" / "results" / "accuracy"
 SERVICE_LOG_DIR = REPO / "logs" / "service"
 FREEZE_TAG = "prediction-freeze"
 ACTIVE_MODELS = (
@@ -154,7 +154,7 @@ def frozen_golden_rows() -> set[str]:
             "--quiet",
             FREEZE_TAG,
             "--",
-            "golden/golden_set.csv",
+            "a1/golden/golden_set.csv",
             "service/prompts/classify_v1.txt",
         ],
         allowed_returncodes=(0, 1),
@@ -495,7 +495,7 @@ def main() -> int:
     ]
     run(comparison_command)
     print("\nAccuracy suite complete. Preserve the evidence with:")
-    print("  git add results/accuracy logs/service")
+    print("  git add a1/results/accuracy logs/service")
     print('  git commit -m "Add official three-model accuracy evidence"')
     print("  git push")
     return 0
